@@ -64,5 +64,5 @@ end
 
 group :production do
   # 本番（Render）では、主なデータを PostgreSQL（Neon）に入れる
-  gem "pg", "~> 1.6"
+  gem "pg", "~> 1.7"
 end
